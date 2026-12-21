@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Created with Grafika (https://www.grafika.cc/) -->
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4301.2" height="4301.2" viewBox="0 0 4301.2 4301.2" preserveAspectRatio="xMidYMid meet">
-	<rect x="0" y="0" width="4301.2" height="4301.2" id="Rectángulo" style="fill:#FFFFFF;" />
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192" height="192" viewBox="0 0 4301.2 4301.2" preserveAspectRatio="xMidYMid meet">
+	<rect x="0" y="0" width="4301.2" height="4301.2" id="Rectángulo" style="fill:#0000FF;fill-opacity:0;" />
 	<g id="Grupo 1222" transform="matrix(3.22005796432495, 0, 0, 3.22005796432495, 523.412980769799, 1102.63995184197)">
 		<path transform="matrix(3.1566059589386, 0, 0, 3.1566059589386, -11332.3307569263, -8975.77773118222)" d="M3806.69 3019.29 L3806.69 3019.29 C3806.69 3037 3821.04 3051.35 3838.75 3051.35 C3856.46 3051.35 3870.81 3037 3870.81 3019.29 C3870.81 3001.58 3856.46 2987.23 3838.75 2987.23 C3821.04 2987.23 3806.69 3001.58 3806.69 3019.29 L3806.69 3019.29 L3806.69 3019.29 L3806.69 3019.29 Z" fill-rule="evenodd" id="Trazado" style="fill:#00ADEF;" />
 		<path transform="matrix(3.1566059589386, 0, 0, 3.1566059589386, -6102.82199263988, -5237.87750066474)" d="M2025.16 1657.68 L2025.16 1657.68 C2064 1679.89 2058.99 1711.36 2059.01 1733.21 L2059.01 1856.17 L2059.01 1867.2 L2124.36 1867.2 L2124.36 1845.14 L2124.36 1780.38 C2124.59 1707.02 2048.59 1657.58 2025.16 1657.68 L2025.16 1657.68 L2025.16 1657.68 L2025.16 1657.68 Z" fill-rule="evenodd" id="Trazado 1" style="fill:#00ADEF;" />
