@@ -411,10 +411,16 @@ header {
     font-size: 22px;
     opacity: 1;
     transition: transform 0.3s, opacity 0.2s;
+    -webkit-tap-highlight-color: transparent;
 }
 .f-redes-rcn a:hover {
     opacity: 1;
     transform: translateY(-3px);
+}
+.f-redes-rcn a:focus,
+.f-redes-rcn a:active {
+    outline: none;
+    background: transparent;
 }
 /*Líneas divisoras y sutiles */
 .f-divider {
@@ -441,20 +447,29 @@ header {
 .f-legal-links {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 18px;
     margin-top: 20px;
 }
 
 .f-legal-links a {
-    color:#ffffff;
+    color: #ffffff;
     text-decoration: none;
     font-size: 13px;
     opacity: 1;
     transition: opacity 0.3s;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.f-legal-links a:hover {
+.f-legal-links a:hover,
+.f-legal-links a:active,
+.f-legal-links a:focus {
     opacity: 1;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    outline: none;
+    background: transparent;
 }
 
 
