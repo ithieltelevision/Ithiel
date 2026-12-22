@@ -22,7 +22,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/ithielpng192px.png">
 
     <!-- 3. Para compatibilidad tradicional con navegadores antiguos (formato ICO opcional) -->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
 
 
 
@@ -35,12 +35,12 @@
     <meta property="og:url" content="https://ithieltv.pages.dev/">
     
 
-<!-- Imagen principal optimizada (Usa URL absoluta y formato recomendado 1200x630px) -->
+<!-- Imagen principal optimizada (Usa URL absoluta) -->
 <meta property="og:image" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
 <meta property="og:image:secure_url" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="764">
 <meta property="og:image:alt" content="Logo e imagen oficial de Ithiel TV">
 
 
@@ -66,7 +66,10 @@
     
     
     
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -79,7 +82,7 @@
     <div class="loader-container">
         
   <!--Logo: Estático en el centro -->
-        <img src="assets/icons/ithieltv.svg" class="loader-logo" alt=" Ithiel TV">
+        <img src="assets/icons/ithieltv.svg" class="loader-logo" alt="Ithiel TV">
 
         <img src="assets/icons/animacion.png" class="spinner-png" alt="Cargando">
 
@@ -102,7 +105,7 @@
 </header>
 
 <!-- CARRUSEL -->
-<section id="inicio"class="hero">
+<section id="inicio" class="hero">
 <div class="slider" id="slider">
     <div class="slides" id="slides">
         <div class="slide slide--bienvenida">
@@ -141,7 +144,7 @@
             <div class="grid-title">Lema Familia</div>
         </div>
        
-        <div class="grid-card" onclick="abrirImagen('assets/img/culto2.jpg','Entrega',
+        <div class="grid-card" onclick="abrirImagen('assets/img/culto2.jpg','Hermano alabe al señor',
         'Foto de la alabanza hermano alabe el señor')">
             
             <img src="assets/img/culto2.jpg" alt="Hermano alabe al señor">
@@ -196,7 +199,7 @@
                 <h2 id="modalTitulo"></h2>
                 <p id="modalDescripcion"></p>
                 <div class="modal-actions">
-                    <a id="btnDescargar" href="" download class="btn-action btn-download">
+                    <a id="btnDescargar" download class="btn-action btn-download">
                         <i class="fas fa-download"></i> Descargar
                     </a>
                     <button id="btnCompartir" class="btn-action btn-share" onclick="compartirContenido()">

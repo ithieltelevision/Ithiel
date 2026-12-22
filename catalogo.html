@@ -4,8 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#000C34">
-    <title>Ithel TV | Catálogo</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Ithiel TV | Catálogo</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/ithieltvazul.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/ithielpng192px.png">
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -24,10 +30,10 @@
     <div class="t-sec"><div class="linea"></div> CATÁLOGO</div>
     
     <div class="filtros">
-        <button id="btn-todo" class="btn-f active" onclick="filtrar('todo')">Todo</button>
-        <button class="btn-f" onclick="filtrar('predicacion')">Predicaciones</button>
-        <button class="btn-f" onclick="filtrar('alabanza')">Alabanzas</button>
-        <button class="btn-f" onclick="filtrar('estudio')">Estudios Bíblicos</button>
+        <button id="btn-todo" class="btn-f active" onclick="filtrar('todo', this)">Todo</button>
+        <button class="btn-f" onclick="filtrar('predicacion', this)">Predicaciones</button>
+        <button class="btn-f" onclick="filtrar('alabanza', this)">Alabanzas</button>
+        <button class="btn-f" onclick="filtrar('estudio', this)">Estudios Bíblicos</button>
     </div>
 
     <div id="lista-videos">

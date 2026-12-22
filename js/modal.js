@@ -10,8 +10,8 @@ function abrirImagen(url, titulo, descripcion) {
     
     if (modal && imgFull) {
         imgFull.src = url;
-        txtTitulo.innerText = titulo;
-        txtDesc.innerText = descripcion;
+        if (txtTitulo) txtTitulo.innerText = titulo;
+        if (txtDesc) txtDesc.innerText = descripcion;
         
         if (btnDescargar) {
             btnDescargar.href = url;
@@ -45,9 +45,16 @@ async function compartirContenido() {
         } catch (err) {
             console.log('Error al compartir:', err);
         }
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+            await navigator.clipboard.writeText(currentShareData.url);
+            alert('Copiado al portapapeles: ' + currentShareData.url);
+        } catch (err) {
+            console.error('Error al copiar al portapapeles:', err);
+            prompt('Copia este enlace:', currentShareData.url);
+        }
     } else {
-        alert("Copiado al portapapeles: " + currentShareData.url);
-        navigator.clipboard.writeText(currentShareData.url);
+        prompt('Copia este enlace:', currentShareData.url);
     }
 }
 

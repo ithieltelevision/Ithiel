@@ -1,17 +1,23 @@
 // ========== CARRUSEL DE IMÁGENES ==========
 let currentIndex = 0;
-const totalSlides = 4;
+const slider = document.getElementById('slider');
 const slidesContainer = document.getElementById('slides');
+const totalSlides = slidesContainer ? slidesContainer.children.length : 0;
 const dots = document.querySelectorAll('.dot');
+let isDragging = false;
 let startX = 0;
 let currentTranslate = 0;
 let prevTranslate = 0;
 let animationID = 0;
 let timer;
 
+function getSlideWidth() {
+    return slider ? slider.clientWidth : window.innerWidth;
+}
+
 function actualizarCarrusel() {
-    if (!slidesContainer) return;
-    currentTranslate = currentIndex * -window.innerWidth;
+    if (!slidesContainer || totalSlides === 0) return;
+    currentTranslate = currentIndex * -getSlideWidth();
     prevTranslate = currentTranslate;
     setSliderPosition();
     if (dots) {
@@ -28,25 +34,29 @@ function setSliderPosition() {
 }
 
 function irASlide(idx) {
-    if (!slidesContainer) return;
-    currentIndex = idx;
+    if (!slidesContainer || totalSlides === 0) return;
+    currentIndex = Math.max(0, Math.min(idx, totalSlides - 1));
     slidesContainer.style.transition = 'transform 0.5s cubic-bezier(0,.51,.07,.04)';
     actualizarCarrusel();
     reiniciarTimer();
 }
 
 function siguienteSlide() {
+    if (totalSlides === 0) return;
     currentIndex = (currentIndex + 1) % totalSlides;
     irASlide(currentIndex);
 }
 
 function reiniciarTimer() {
     if (timer) clearInterval(timer);
-    timer = setInterval(siguienteSlide, 6000);
+    if (totalSlides > 1) {
+        timer = setInterval(siguienteSlide, 6000);
+    }
 }
 
 function touchStart(event) {
-    if (!slidesContainer) return;
+    if (!slidesContainer || !event.touches.length) return;
+    isDragging = true;
     startX = event.touches[0].clientX;
     clearInterval(timer);
     slidesContainer.style.transition = 'none';
@@ -54,7 +64,7 @@ function touchStart(event) {
 }
 
 function touchMove(event) {
-    if (!slidesContainer || startX === 0) return;
+    if (!slidesContainer || !isDragging || !event.touches.length) return;
     const currentX = event.touches[0].clientX;
     const diff = currentX - startX;
     
@@ -66,7 +76,8 @@ function touchMove(event) {
 }
 
 function touchEnd() {
-    if (!slidesContainer) return;
+    if (!slidesContainer || !isDragging) return;
+    isDragging = false;
     cancelAnimationFrame(animationID);
     const movedBy = currentTranslate - prevTranslate;
     
@@ -74,18 +85,17 @@ function touchEnd() {
     if (movedBy > 70 && currentIndex > 0) currentIndex -= 1;
     
     irASlide(currentIndex);
-    startX = 0;
 }
 
 function animation() {
     setSliderPosition();
-    if (startX !== 0) requestAnimationFrame(animation);
+    if (isDragging) requestAnimationFrame(animation);
 }
 
-const slider = document.getElementById('slider');
-if (slider) {
-    slider.addEventListener('touchstart', touchStart);
-    slider.addEventListener('touchend', touchEnd);
-    slider.addEventListener('touchmove', touchMove);
+if (slider && slidesContainer) {
+    slider.addEventListener('touchstart', touchStart, { passive: true });
+    slider.addEventListener('touchend', touchEnd, { passive: true });
+    slider.addEventListener('touchmove', touchMove, { passive: true });
+    window.addEventListener('resize', actualizarCarrusel);
     reiniciarTimer();
 }

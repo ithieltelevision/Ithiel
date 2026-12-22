@@ -67,8 +67,8 @@
 
         if (!img.dataset.mediaListeners) {
             img.dataset.mediaListeners = 'true';
-            img.addEventListener('load', () => finalizarCarga(wrapper), { once: true });
-            img.addEventListener('error', () => finalizarCarga(wrapper), { once: true });
+            img.addEventListener('load', () => finalizarCarga(wrapper));
+            img.addEventListener('error', () => finalizarCarga(wrapper));
         }
 
         // Las imágenes en caché pueden estar listas antes de registrar los eventos.

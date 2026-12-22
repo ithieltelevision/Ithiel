@@ -8,15 +8,7 @@
     --Menta:#1EFFCE;
 }
 
-/*Declaracion fuente local*/
-@font-face {
-    font-family:'inter';
-    src: url('Inter-VariableFont_opsz,wght.ttf'),
-    format ('truetype-variations');
-    
-    font-weight: 100 900;
-    font-style:normal;
-}
+/*Fuente cargada desde Google Fonts en cada página HTML*/
 
 
 
@@ -25,7 +17,7 @@ body {
     margin: 0; 
     background: var(--fondo); 
     color:var(--Blanco); 
-    font-family:'inter', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight:400;
     
     overflow-x: hidden; 
@@ -35,8 +27,8 @@ body {
     /*suave al hacer clic en enlaces */
 }
 
-.body.loaded{
-overflow-y:auto;
+body.loaded {
+    overflow-y: auto;
 }
 
 
@@ -243,15 +235,10 @@ header {
     z-index: 2; 
     font-size: 24px;
     margin: 0;
-    position:relative;
-    z-index:2;
 }
    /* carrusel*/
 .slide--bienvenida{
-    background-image:linear-gradient(to top,
-var(--fondo)0%, transparent 30%),
-    
-    url('../assets/img/imagen1.jpg');}
+    background-image: url('../assets/img/imagen1.jpg');}
     
     
     .slide--esperanza{
@@ -469,10 +456,6 @@ var(--fondo)0%, transparent 30%),
 .f-legal-links a:hover {
     opacity: 1;
 }
-/* Escudo scroll horizontal por las líneas 100vw */
-body {
-    overflow-x: hidden;
-}
 
 
 
@@ -574,11 +557,40 @@ body {
 /*imagen completa*/
 
 #imgFull {
-    max-width: 105%;
+    max-width: 100%;
     max-height: 70vh; /* Limita altura para dejar espacio al texto */
     border-radius: 0px;
     object-fit: contain;
     box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}
+
+/* --- Contenedores de carga de medios (js/main.js) --- */
+.media-loading-wrapper {
+    display: block;
+    position: relative;
+    width: 100%;
+}
+
+.media-modal-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.media-loading-wrapper.media-pending::after,
+.media-video-wrapper.media-pending::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 32px;
+    height: 32px;
+    margin: -16px 0 0 -16px;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-top-color: var(--Menta);
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+    pointer-events: none;
+    z-index: 5;
 }
 
 .modal-info-container {
