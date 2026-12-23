@@ -7,14 +7,14 @@
     <meta name="google-site-verification" content="TTwjrYAjyImPol9SQFGgD4XYtaUmMuItC5MXbGm2HTM" />
     
     <!--Titulo pincipal-->
-    <title>Ithiel TV</title>
+    <title>Ithiel TV | Canal oficial de televisión y contenido cristiano</title>
     
     
     <!-- METADESCRIPCIÓN (El texto que aparece debajo del título en Google) -->
-<meta name="description" content="Bienvenidos a Ithiel Televisión. Transmisiones en vivo, cultos, mensajes de esperanza, coros, adoración y momentos especiales en familia.">
+    <meta name="description" content="Bienvenidos a Ithiel Televisión. Transmisiones en vivo, cultos, mensajes de esperanza, coros, adoración y momentos especiales en familia.">
     
     <!-- URL CANÓNICA (Evita contenido duplicado y valida el dominio) -->
-<link rel="canonical" href="https://ithieltv.pages.dev/">
+    <link rel="canonical" href="https://ithieltv.pages.dev/">
     
     <!-- para los favicon -->
     <!-- 1. Para la mayoría de navegadores modernos y pestañas (formato SVG) -->
@@ -25,45 +25,65 @@
     <!-- 3. Para compatibilidad tradicional con navegadores antiguos (formato ICO opcional) -->
     <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
 
-
-
-    
- <!-- META ETIQUETAS OPEN GRAPH (Facebook, WhatsApp, LinkedIn, etc.) -->
+    <!-- META ETIQUETAS OPEN GRAPH (Facebook, WhatsApp, LinkedIn, etc.) -->
     <meta property="og:site_name" content="Ithiel TV">
+    <meta property="og:locale" content="es_CO">
     <meta property="og:title" content="Canal oficial de televisión y contenido cristiano - Ithiel TV">
-    <meta property="og:description" content="Encuentra en Ithiel Televisión. Transmisiones en vivo, cultos, mensajes de esperanza, coros, adoración y momentos especiales en familia.">
+    <meta property="og:description" content="Encuentra en Ithiel Televisión transmisiones en vivo, cultos, mensajes de esperanza, coros, adoración y momentos especiales en familia.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ithieltv.pages.dev/">
+    <meta property="og:image" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
+    <meta property="og:image:secure_url" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1080">
+    <meta property="og:image:height" content="764">
+    <meta property="og:image:alt" content="Logo e imagen oficial de Ithiel TV">
+
+    <!-- TWITTER / X CARDS -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Canal oficial de televisión y contenido cristiano - Ithiel TV">
+    <meta name="twitter:description" content="Encuentra en Ithiel Televisión transmisiones en vivo, cultos, mensajes de esperanza, coros, adoración y momentos especiales en familia.">
+    <meta name="twitter:image" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
+    <meta name="twitter:image:alt" content="Logo e imagen oficial de Ithiel TV">
     
-
-<!-- Imagen principal optimizada (Usa URL absoluta) -->
-<meta property="og:image" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
-<meta property="og:image:secure_url" content="https://ithieltv.pages.dev/assets/img/imagen1.jpg">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1080">
-<meta property="og:image:height" content="764">
-<meta property="og:image:alt" content="Logo e imagen oficial de Ithiel TV">
-
-
-
-
-
-    
-    
-
-    
-    
-    
-    <!-- DATOS ESTRUCTURADOS JSON-LD (Permite a Google reconocer el nombre del sitio y logo) -->
-<script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "WebSite",
-"name": "Ithiel TV",
-"alternateName": "Ithiel Television",
-"url": "https://ithieltv.pages.dev/"
-}
-</script>
+    <!-- DATOS ESTRUCTURADOS JSON-LD (Permite a Google reconocer el nombre del sitio, logo y redes oficiales) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://ithieltv.pages.dev/#website",
+          "name": "Ithiel TV",
+          "alternateName": "Ithiel Televisión",
+          "url": "https://ithieltv.pages.dev/",
+          "inLanguage": "es",
+          "publisher": {
+            "@id": "https://ithieltv.pages.dev/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://ithieltv.pages.dev/#organization",
+          "name": "Ithiel TV",
+          "alternateName": "Ithiel Televisión",
+          "url": "https://ithieltv.pages.dev/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://ithieltv.pages.dev/assets/icons/ithielpng192px.png",
+            "width": 192,
+            "height": 192
+          },
+          "sameAs": [
+            "https://facebook.com/ithieltv",
+            "https://instagram.com/ithiel.tv",
+            "https://youtube.com/@ithieltv",
+            "https://whatsapp.com/channel/0029ValvgwzJkK78LKCbSD3l"
+          ]
+        }
+      ]
+    }
+    </script>
     
     
     
@@ -110,7 +130,7 @@
 <div class="slider" id="slider">
     <div class="slides" id="slides">
         <div class="slide slide--bienvenida">
-            <h3>Bienvenidos a Ithiel Televisión</h3>
+            <h1>Bienvenidos a Ithiel Televisión</h1>
         </div>
         <div class="slide slide--esperanza">
             <h3>Mensajes de esperanza</h3>
@@ -132,7 +152,7 @@
 
 <!-- SECCIÓN CULTOS -->
 <section class="sec">
-    <div class="t-sec"><div class="linea"></div>Cultos</div>
+    <h2 class="t-sec"><span class="linea" aria-hidden="true"></span>Cultos</h2>
     <div class="grid-container">
        
     <div class="grid-card" 
@@ -161,7 +181,7 @@
 
 <!-- SECCIÓN VISITAS -->
 <section class="sec">
-    <div class="t-sec"><div class="linea"></div>Visitas</div>
+    <h2 class="t-sec"><span class="linea" aria-hidden="true"></span>Visitas</h2>
     <div class="grid-container">
        
         <div class="grid-card" onclick="abrirImagen('assets/img/Visita1.jpg', 'Mañanitas', 'Embarcándose después del culto en las mañanitas')">
@@ -179,7 +199,7 @@
 
 <!-- SECCIÓN MOMENTOS ESPECIALES -->
 <section class="sec" style="margin-top: -10px;"> 
-    <div class="t-sec"><div class="linea"></div>Momentos Especiales</div>
+    <h2 class="t-sec"><span class="linea" aria-hidden="true"></span>Momentos Especiales</h2>
     <div class="grid-container">
        
         <div class="grid-card" onclick="abrirImagen('assets/img/momentos1.jpg', 'Cumpleaños de Noris', 'Celebración especial')">

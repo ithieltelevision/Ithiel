@@ -230,10 +230,12 @@ header {
 }
 
 /* Asegura que el texto quede por encima de la sombra */
+.slide h1,
 .slide h3 {
     position: relative;
     z-index: 2; 
     font-size: 24px;
+    font-weight: 700;
     margin: 0;
 }
    /* carrusel*/
@@ -491,6 +493,7 @@ header {
         aspect-ratio: 16 / 9;
     }
     /* Reduce tamaño de fuente de los títulos del carrusel */
+    .slide h1,
     .slide h3 {
         font-size: 18px;
     }
